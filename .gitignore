@@ -1,10 +1,22 @@
-# Secrets / environment
 .env
 .env.*
 !.env.example
 
-# Бусад хэрэггүй файлууд
 __pycache__/
-*.pyc
+*.py[cod]
 node_modules/
+
+.venv/
+venv/
+.pytest_cache/
+dist/
+build/
+
+.vscode/
+.idea/
 .DS_Store
+Thumbs.db
+
+*.log
+*.db
+*.sqlite3
